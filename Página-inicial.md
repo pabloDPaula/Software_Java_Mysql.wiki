@@ -1,1 +1,1 @@
-Manual do software Codevix usando Java e mySQL no framework Netbeans
+Manual do software Codevix usando Java e mySQL no Netbeans
